@@ -1,8 +1,10 @@
-# mc-framework
+# MC Framework
 
-마인크래프트 커뮤니티 서버를 위한 모듈형 웹 프레임워크입니다.
+A modular web framework for Minecraft community servers.
 
-## 기술 스택
+Built with support from PLAYFARM.KR.
+
+## Tech stack
 
 - NestJS
 - Prisma
